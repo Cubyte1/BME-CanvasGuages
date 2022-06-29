@@ -37,7 +37,7 @@ JSONVar readings;
 unsigned long lastTime = 0;
 unsigned long timerDelay = 10000;
 
-
+// dean
 
 // Create a sensor object
 Adafruit_BME280 bme; // BME280 connect to ESP32 I2C (GPIO 21 = SDA, GPIO 22 = SCL)
