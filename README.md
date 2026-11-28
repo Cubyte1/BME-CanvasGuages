@@ -185,13 +185,15 @@ BME-CanvasGuages/
 5. Document the actual Si4463 hardware, SPI pin mapping and receiver schematic.
 6. Add an actual screenshot to `docs/images/` and embed it at the top of this README.
 
-## Credits and licensing
+## Acknowledgements and project origin
 
-The ESP32 web-gauges starting point is credited in the original `src/main.cpp` to **Rui Santos, Random Nerd Tutorials**:
+This project is an extended adaptation of the ESP32 web-server gauges tutorial by Rui Santos and Random Nerd Tutorials (Rui and Sara Santos).
 
-- [ESP32 Web Server Gauges tutorial](https://randomnerdtutorials.com/esp32-web-server-gauges/)
+Original tutorial: https://randomnerdtutorials.com/esp32-web-server-gauges/
 
-The firmware header includes its original permission notice. Additional third-party libraries and browser assets may have separate licence terms. **This README does not assign a new blanket licence** to the original tutorial code, RF4463 library, gauge assets or other bundled third-party files. Preserve existing notices and review redistribution conditions before publishing further derivatives.
+The original web-server architecture, BME280 interface, HTML/CSS and JavaScript gauges are retained or adapted. Additional functionality in this repository includes Wi-Fi access-point operation, locally hosted dashboard assets, Si4463 reception, packet-integrity checking, weather-station decoding and radio-triggered dashboard updates. These additions do not establish exclusive authorship of underlying libraries or decoding algorithms.
+
+This is an independent adaptation, not an official Random Nerd Tutorials project. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for licence information and unresolved provenance checks. No blanket licence is asserted.
 
 ## Disclaimer
 
